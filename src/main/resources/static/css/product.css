@@ -1,0 +1,170 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    width: 1200px;
+    margin: auto;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 260px;
+    padding: 10px;
+}
+
+.filter{
+    margin: 0 0 20px;
+    padding: 5px 10px;
+    color: #ffffff;
+    background-color: #CD9B32;
+    border-radius: 10px;
+}
+
+.filter span{
+    font-size: 14px;
+}
+
+.scroll-select{
+    height: 200px;
+    overflow-y: auto;
+}
+
+.sidebar .box {
+    border: 1px solid #CD9B32;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.sidebar h3 {
+    background: #CD9B32;
+    color: #fff;
+    padding: 10px;
+    margin: 0;
+    border-radius: 5px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 10px;
+}
+
+.sidebar li {
+    padding: 6px 0;
+    cursor: pointer;
+}
+
+.sidebar label {
+    display: block;
+    padding: 6px 10px;
+}
+
+/* CONTENT */
+.content {
+    flex: 1;
+    padding: 10px 20px;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Sắp Xếp Sản Phẩm */
+.sort-product-container{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.btn-sort{
+    border: 1px solid #CD9B32;
+    background-color: #ffffff;
+    color: #CD9B32;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.btn-sort:hover{
+    color: #ffffff;
+    background-color: #d5a94f;
+    cursor: pointer;
+}
+
+/* PRODUCT GRID */
+.product-grid {
+    display: grid;
+    /*flex-wrap: wrap; */  /* Cho phép rớt dòng khi hết chỗ */
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: center;
+    gap: 20px; /* Khoảng cách giữa các thẻ */
+    width: 100%;
+}
+
+/* Thẻ sản phẩm */
+.product-card {
+    background: #fff;
+    max-width: 250px;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    transition: 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    cursor: pointer;
+}
+
+/* Khung chứa ảnh và nhãn */
+.image-box {
+    position: relative;
+    width: 100%;
+    height: 240px;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Nhãn Giảm giá & New */
+.badge-discount, .badge-new {
+    position: absolute;
+    left: 10px;
+    padding: 3px 8px;
+    font-size: 11px;
+    font-weight: bold;
+    color: #fff;
+    border-radius: 5px;
+}
+
+.badge-discount {
+    top: 10px;
+    background-color: #e74c3c;
+}
+
+.badge-new {
+    top: 35px; /* Nằm dưới nhãn giảm giá nếu có cả hai */
+    background-color: #f1c40f;
+}
+
+.wishlist {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: #e74c3c;
+    cursor: pointer;
+}

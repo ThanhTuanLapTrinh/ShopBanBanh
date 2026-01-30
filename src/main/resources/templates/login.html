@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng nhập - Tiệm Bánh Bơ Vơ</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="icon" th:href="@{/images/logobrowser.png}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Playball&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div th:replace="fragments/header :: siteHeader"></div>
+
+<div class="banner-custom-container" th:style="'background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('+ @{/images/breadcrumb.png} +')'">
+    <h2>ĐĂNG NHẬP TÀI KHOẢN</h2>
+    <div class="banner-custom-content">
+        <a th:href="@{/}">Trang chủ</a>
+        >
+        <span>Đăng nhập tài khoản</span>
+    </div>
+</div>
+
+<main class="page-form">
+    <section class="login-container">
+        <h1 class="login-title">ĐĂNG NHẬP</h1>
+
+        <form class="login-form" th:action="@{/auth/login}" method="post">
+            <input class="input-login-email" type="email" name="email" placeholder="Email" required>
+            <input class="input-login-password" type="password" name="password" placeholder="Mật khẩu" required>
+            <button type="submit" class="btn-login">Đăng nhập</button>
+        </form>
+
+        <a href="#" class="forgot-password">Quên mật khẩu</a>
+
+        <div class="separator">Hoặc đăng nhập bằng</div>
+
+        <div class="social-group">
+            <button class="social-btn btn-facebook">
+                <span class="icon">f</span> Facebook
+            </button>
+            <button class="social-btn btn-google">
+                <span class="icon">G+</span> Google
+            </button>
+        </div>
+    </section>
+</main>
+<div th:replace="fragments/footer :: siteFooter"></div>
+</body>
+</html>

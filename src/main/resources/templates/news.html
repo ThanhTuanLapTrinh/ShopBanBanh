@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Tin tức - Tiệm Bánh Bơ Vơ</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="stylesheet" th:href="@{/css/product.css}">
+    <link rel="icon" th:href="@{/images/logobrowser.png}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Playball&display=swap" rel="stylesheet">
+</head>
+<body>
+<div th:replace="fragments/header :: siteHeader"></div>
+
+<div class="banner-custom-container" th:style="'background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('+ @{/images/breadcrumb.png} +')'">
+    <h2>TIN TỨC</h2>
+    <div class="banner-custom-content">
+        <a th:href="@{/}">Trang chủ</a>
+        >
+        <span>Tin tức</span>
+    </div>
+</div>
+<main>
+    <div class="news-container">
+
+        <!-- LEFT CONTENT -->
+        <div class="news-content-list">
+
+            <div class="news-content-item">
+                <div class="news-content-thumb">
+                    <span class="news-content-date">17/08/2023</span>
+                    <img src="donut.jpg" alt="">
+                </div>
+                <h3>Donut chỉ từ 8k tại Dola</h3>
+                <p>Nhắc đến bánh Donut, dân sành thưởng thức hẳn không còn xa lạ...</p>
+            </div>
+
+            <div class="news-content-item">
+                <div class="news-content-thumb">
+                    <span class="news-content-date">17/08/2023</span>
+                    <img src="croissant.jpg" alt="">
+                </div>
+                <h3>Croissant ngàn lớp - đa dạng cách thưởng thức</h3>
+                <p>Những chiếc bánh sừng bò với hương bơ thơm béo đặc trưng...</p>
+            </div>
+
+            <div class="news-content-item">
+                <div class="news-content-thumb">
+                    <span class="news-content-date">17/08/2023</span>
+                    <img src="tart.jpg" alt="">
+                </div>
+                <h3>Bánh Tart thơm ngậy không thể bỏ lỡ</h3>
+                <p>Tart trứng là loại bánh đường phố nổi tiếng ở Hong Kong...</p>
+            </div>
+
+            <div class="news-content-item">
+                <div class="news-content-thumb">
+                    <span class="news-content-date">17/08/2023</span>
+                    <img src="frozen.jpg" alt="">
+                </div>
+                <h3>Bánh đông lạnh tiện lợi - ngon miệng</h3>
+                <p>Bánh đông lạnh đã trở thành một sản phẩm quen thuộc...</p>
+            </div>
+
+        </div>
+
+        <!-- SIDEBAR -->
+        <div class="news-content-sidebar">
+
+            <div class="news-content-box">
+                <h2>Danh mục tin tức</h2>
+                <ul class="news-content-category">
+                    <li>Trang chủ</li>
+                    <li>Giới thiệu</li>
+                    <li>Sản phẩm <span>+</span></li>
+                    <li class="news-active">Tin tức</li>
+                    <li>Liên hệ</li>
+                    <li>Hệ thống cửa hàng</li>
+                    <li>Câu hỏi thường gặp</li>
+                </ul>
+            </div>
+
+            <div class="news-content-box">
+                <h2>Tin tức nổi bật</h2>
+
+                <div class="news-hot-item">
+                    <span class="news-number">1</span>
+                    <img src="donut.jpg">
+                    <div>
+                        <p>Donut chỉ từ 8k tại Dola</p>
+                        <small>17/08/2023</small>
+                    </div>
+                </div>
+
+                <div class="news-hot-item">
+                    <span class="news-number">2</span>
+                    <img src="croissant.jpg">
+                    <div>
+                        <p>Croissant ngàn lớp</p>
+                        <small>17/08/2023</small>
+                    </div>
+                </div>
+
+                <div class="news-hot-item">
+                    <span class="news-number">3</span>
+                    <img src="tart.jpg">
+                    <div>
+                        <p>Bánh Tart thơm ngậy</p>
+                        <small>17/08/2023</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+<div th:replace="fragments/footer :: siteFooter"></div>
+</body>
+</html>

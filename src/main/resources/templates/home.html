@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Tiệm Bánh Bơ Vơ</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="icon" th:href="@{/images/logobrowser.png}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Playball&display=swap" rel="stylesheet">
+</head>
+<body>
+<div th:replace="fragments/header :: siteHeader"></div>
+
+<main>
+    <section class="hero-banner" th:style="'background-image: url(' + @{/images/banner.png} + ')'">
+        <div class="banner-content">
+            <div class="banner-border">
+                <h3>Bánh tươi mỗi ngày</h3>
+                <p>Giảm đến 20% khi đặt hàng qua web</p>
+                <a href="#" class="btn-shop">Xem ngay</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="service-wrapper">
+        <div class="container-custom  service-container">
+            <div class="service-item">
+                <div class="service-icon"><i class="fa-solid fa-box-open"></i></div>
+                <div class="service-content">
+                    <h3>Miễn phí vận chuyển</h3>
+                    <p>Áp dụng free ship cho tất cả đơn hàng từ 300 nghìn</p>
+                </div>
+            </div>
+
+            <div class="service-item">
+                <div class="service-icon"><i class="fa-solid fa-rotate-left"></i></div>
+                <div class="service-content">
+                    <h3>Đổi trả dễ dàng</h3>
+                    <p>Đổi ngay trong ngày nếu như bánh không đúng yêu cầu</p>
+                </div>
+            </div>
+
+            <div class="service-item">
+                <div class="service-icon"><i class="fa-solid fa-headset"></i></div>
+                <div class="service-content">
+                    <h3>Hỗ trợ nhanh chóng</h3>
+                    <p>Gọi Hotline: 19006750 để được hỗ trợ ngay</p>
+                </div>
+            </div>
+
+            <div class="service-item">
+                <div class="service-icon"><i class="fa-solid fa-credit-card"></i></div>
+                <div class="service-content">
+                    <h3>Thanh toán đa dạng</h3>
+                    <p>Thanh toán khi nhận hàng, Napas, Visa, Chuyển Khoản</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container-custom section-category-home">
+        <div class="category-card-home">
+            <img th:src="@{/images/category1.png}" alt="Bánh kép">
+            <div class="category-card-overlay">
+                <h3>Bánh kép</h3>
+                <p>Xem ngay</p>
+            </div>
+        </div>
+
+        <div class="category-card-home">
+            <img th:src="@{/images/category2.png}" alt="Bánh su kem">
+            <div class="category-card-overlay">
+                <h3>Bánh su kem</h3>
+                <p>Xem ngay</p>
+            </div>
+        </div>
+
+        <div class="category-card-home">
+            <img th:src="@{/images/category3.png}" alt="Bánh mì nướng">
+            <div class="category-card-overlay">
+                <h3>Bánh mì nướng</h3>
+                <p>Xem ngay</p>
+            </div>
+        </div>
+
+        <div class="category-card-home">
+            <img th:src="@{/images/category4.png}" alt="Bánh khác">
+            <div class="category-card-overlay">
+                <h3>Bánh khác</h3>
+                <p>Xem ngay</p>
+            </div>
+        </div>
+    </section>
+
+    <!--  SẢN PHẨM SALE  -->
+    <section class="container-custom product-sales-container">
+        <div class="product-sales-header">
+            <h1 class="main-title">Bánh Đang giảm giá</h1>
+            <div class="decoration">
+                <img th:src="@{/images/decorated.png}" alt="Trang trí">
+            </div>
+            <p class="sales-sub-title">Chương trình đã kết thúc, hẹn gặp lại trong thời gian sớm nhất!</p>
+        </div>
+
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="image-box">
+                    <img th:src="@{/images/sp9.png}" alt="Bánh">
+                    <span class="badge-discount">- 10%</span>
+                    <i class="wishlist fa-regular fa-heart heart-icon"></i>
+                    <div class="product-actions">
+                        <span class="action-btn">
+                            <i class="fa fa-shopping-basket"></i>
+                        </span>
+                        <span class="action-btn">
+                            <i class="fa fa-search"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h3>Bánh Sừng Bò Mini</h3>
+                    <div class="sales-product-price">
+                        <span class="new-price">36.000đ</span>
+                        <span class="old-price">40.000đ</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-box">
+                    <img th:src="@{/images/sp10.png}" alt="Bánh">
+                    <span class="badge-discount">- 25%</span>
+                    <span class="badge-new">New</span>
+                    <i class="wishlist fa-regular fa-heart heart-icon"></i>
+                    <div class="product-actions">
+                        <span class="action-btn">
+                            <i class="fa fa-shopping-basket"></i>
+                        </span>
+                        <span class="action-btn">
+                            <i class="fa fa-search"></i>
+                        </span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Bánh Mì Nướng Caramen</h3>
+                    <div class="price">
+                        <span class="new-price">15.000đ</span>
+                        <span class="old-price">20.000đ</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-box">
+                    <img th:src="@{/images/sp11.png}" alt="Bánh">
+                    <span class="badge-discount">- 16%</span>
+                    <span class="badge-new">New</span>
+                    <i class="wishlist fa-regular fa-heart heart-icon"></i>
+                    <div class="product-actions">
+                        <span class="action-btn">
+                            <i class="fa fa-shopping-basket"></i>
+                        </span>
+                        <span class="action-btn">
+                            <i class="fa fa-search"></i>
+                        </span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Bánh Quy Mơ Mứt Dâu</h3>
+                    <div class="price">
+                        <span class="new-price">42.000đ</span>
+                        <span class="old-price">50.000đ</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-box">
+                    <img th:src="@{/images/sp12.png}" alt="Bánh">
+                    <span class="badge-discount">- 28%</span>
+                    <i class="wishlist fa-regular fa-heart heart-icon"></i>
+                    <div class="product-actions">
+                        <span class="action-btn">
+                            <i class="fa fa-shopping-basket"></i>
+                        </span>
+                        <span class="action-btn">
+                            <i class="fa fa-search"></i>
+                        </span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Caramen</h3>
+                    <div class="price">
+                        <span class="new-price">13.000đ</span>
+                        <span class="old-price">18.000đ</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-box">
+                    <img th:src="@{/images/sp13.png}" alt="Bánh">
+                    <span class="badge-discount">- 21%</span>
+                    <i class="wishlist fa-regular fa-heart heart-icon"></i>
+                    <div class="product-actions">
+                        <span class="action-btn">
+                            <i class="fa fa-shopping-basket"></i>
+                        </span>
+                        <span class="action-btn">
+                            <i class="fa fa-search"></i>
+                        </span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Mousse Chanh Leo</h3>
+                    <div class="price">
+                        <span class="new-price">31.000đ</span>
+                        <span class="old-price">39.000đ</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  BANNER 2 BÊN CỦA TRANG HOME -->
+    <section class="section-banner-2">
+        <div class="banner2-card banner2-left-card">
+            <div class="banner2-overlay"></div>
+            <div class="banner2-content">
+                <h1>Fresh Bakery</h1>
+                <p>Baked with Love</p>
+            </div>
+        </div>
+
+        <div class="banner2-card banner2-right-card">
+            <div class="banner2-overlay"></div>
+            <div class="banner2-content">
+                <h1>Sweet Cakes</h1>
+                <p>Daily Handmade</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!--  SẢN PHẨM MỚI  -->
+    <section class="container-custom">
+        <h1 class="main-title">Bánh mới nhất</h1>
+        <div class="decoration">
+            <img th:src="@{/images/decorated.png}" alt="Trang trí">
+        </div>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="image-box">
+                    <img th:src="@{/images/newsp1.png}" alt="Bánh">
+                    <span class="badge-discount">- 25%</span>
+                    <span class="badge-new">New</span>
+                    <!--<div class="wishlist">❤</div>-->
+                    <i class="wishlist fa-regular fa-heart heart-icon"></i>
+                    <div class="product-actions">
+                        <span class="action-btn">
+                            <i class="fa fa-shopping-basket"></i>
+                        </span>
+                        <span class="action-btn">
+                            <i class="fa fa-search"></i>
+                        </span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Bánh Mì Nướng Caramen</h3>
+                    <p class="new-price">15.000đ <span class="old-price">20.000đ</span></p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-box">
+                    <img th:src="@{/images/sp14.png}" alt="Bánh">
+                    <span class="badge-new">New</span>
+                    <!--<div class="wishlist">❤</div>-->
+                    <i class="wishlist fa-regular fa-heart heart-icon"></i>
+                    <div class="product-actions">
+                        <span class="action-btn">
+                            <i class="fa fa-shopping-basket"></i>
+                        </span>
+                        <span class="action-btn">
+                            <i class="fa fa-search"></i>
+                        </span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Bánh Quy Dừa</h3>
+                    <p class="new-price">42.000đ</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-box">
+                    <img th:src="@{/images/newsp3.png}" alt="Bánh">
+                    <span class="badge-new">New</span>
+                    <!-- <div class="wishlist">❤</div> -->
+                    <i class="wishlist fa-regular fa-heart heart-icon"></i>
+                    <div class="product-actions">
+                        <span class="action-btn">
+                            <i class="fa fa-shopping-basket"></i>
+                        </span>
+                        <span class="action-btn">
+                            <i class="fa fa-search"></i>
+                        </span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Bánh Quy Mơ Mứt Dâu</h3>
+                    <p class="new-price">42.000đ <span class="old-price">50.000đ</span> </p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-box">
+                    <img th:src="@{/images/sp15.png}" alt="Bánh">
+                    <span class="badge-new">New</span>
+                    <!-- <div class="wishlist">❤</div>-->
+                    <i class="wishlist fa-regular fa-heart heart-icon"></i>
+                    <div class="product-actions">
+                        <span class="action-btn">
+                            <i class="fa fa-shopping-basket"></i>
+                        </span>
+                        <span class="action-btn">
+                            <i class="fa fa-search"></i>
+                        </span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Bánh Su Kem Nhân Vani</h3>
+                    <p class="new-price">29.000đ</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-box">
+                    <img th:src="@{/images/sp16.png}" alt="Bánh">
+                    <span class="badge-new">New</span>
+                    <!--<div class="wishlist">❤</div>-->
+                    <i class="wishlist fa-regular fa-heart heart-icon"></i>
+                    <div class="product-actions">
+                        <span class="action-btn">
+                            <i class="fa fa-shopping-basket"></i>
+                        </span>
+                        <span class="action-btn">
+                            <i class="fa fa-search"></i>
+                        </span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Bánh Cuộn Vani 110G</h3>
+                    <p class="new-price">35.000đ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container-custom section-about-home">
+        <div class="about-home-row">
+            <div class="about-home-column about-home-text-side">
+                <h2 class="about-home-title">Bánh Mousse Sữa Chua</h2>
+                <p class="about-home-description">
+                    Những chiếc bánh mousse sữa chua béo thơm, mềm ngọt là món tráng miệng được nhiều người yêu thích trong những ngày oi bức.
+                </p>
+                <a href="#" class="about-home-btn">Xem ngay</a>
+            </div>
+            <div class="about-home-column about-home-image-side">
+                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?q=80&w=1000" alt="Bánh Mousse">
+            </div>
+        </div>
+
+        <div class="about-home-row reverse">
+            <div class="about-home-column about-home-text-side">
+                <h2 class="about-home-title">Bánh Dark Chocolate</h2>
+                <p class="about-home-description">
+                    Nếu bạn là tín đồ của chocolate thì không thể bỏ qua loại bánh Dark Chocolate của Brodard. Không phải là vị đắng nhè nhẹ, bánh đem lại cho người thưởng thức vị đắng đặc trưng nguyên thủy của socola mà chỉ cần thử một lần là sẽ mê đắm.
+                </p>
+                <a href="#" class="about-home-btn">Xem ngay</a>
+            </div>
+            <div class="about-home-column about-home-image-side">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=1000" alt="Bánh Chocolate">
+            </div>
+        </div>
+    </section>
+
+    <section class="news-section">
+        <h2 class="news-title">Tin tức mới nhất</h2>
+        <div class="decoration">
+            <img th:src="@{/images/decorated.png}" alt="Trang trí">
+        </div>
+
+        <div class="news-list">
+            <!-- Item 1 -->
+            <div class="news-card">
+                <div class="news-image">
+                    <span class="news-date">17/08/2023</span>
+                    <img th:src="@{/images/blog1.png}" alt="">
+                </div>
+                <h3>Donut chỉ từ 8k tại Dola</h3>
+                <div class="line"></div>
+                <p>
+                    Nhắc đến bánh Donut, dân sành thưởng thức hẳn không còn xa lạ gì
+                    với món ăn vặt rất phổ biến ở các nước phương Tây này...
+                </p>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="news-card">
+                <div class="news-image">
+                    <span class="news-date">17/08/2023</span>
+                    <img th:src="@{/images/blog2.png}" alt="">
+                </div>
+                <h3>Croissant ngàn lớp - đa dạng cách thưởng thức</h3>
+                <div class="line"></div>
+                <p>
+                    Những chiếc bánh sừng bò với hương bơ thơm béo đặc trưng
+                    cùng kết cấu “ngàn” lớp bánh...
+                </p>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="news-card">
+                <div class="news-image">
+                    <span class="news-date">17/08/2023</span>
+                    <img th:src="@{/images/blog3.png}" alt="">
+                </div>
+                <h3>Bánh Tart thơm ngậy không thể bỏ lỡ</h3>
+                <div class="line"></div>
+                <p>
+                    Tart trứng là loại bánh đường phố nổi tiếng ở Hong Kong
+                    được rất nhiều người yêu thích...
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonial-section">
+        <div class="overlay-bg"></div>
+
+        <div class="testimonial-header">
+            <h2>Khách hàng nói gì</h2>
+            <div class="decoration">
+                <img th:src="@{/images/decorated.png}" alt="Trang trí">
+            </div>
+        </div>
+
+        <div class="testimonial-list">
+            <!-- Card 1 -->
+            <div class="testimonial-card">
+                <div class="card-header">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="">
+                    <div>
+                        <h3>Hoàng Dung</h3>
+                        <span>Nhân Viên Văn Phòng</span>
+                    </div>
+                </div>
+
+                <p>
+                    Tất cả các loại bánh của Dola Bakery đều rất ngon, hương vị đặc
+                    biệt lại còn rất đa dạng. Nhân viên ở đây thì rất dễ thương,
+                    tư vấn rất nhiệt tình. Cảm ơn Dola Bakery đã mang lại cho tôi
+                    trải nghiệm tuyệt vời. Tôi sẽ luôn ủng hộ.
+                </p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="testimonial-card">
+                <div class="card-header">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="">
+                    <div>
+                        <h3>Sở Bình</h3>
+                        <span>Chủ Shop Đồ Ngủ Bin Bin</span>
+                    </div>
+                </div>
+
+                <p>
+                    Tất cả các loại bánh của Dola Bakery đều rất ngon, hương vị đặc
+                    biệt lại còn rất đa dạng. Nhân viên ở đây thì rất dễ thương,
+                    tư vấn rất nhiệt tình. Cảm ơn Dola Bakery đã mang lại cho tôi
+                    trải nghiệm tuyệt vời. Tôi sẽ luôn ủng hộ.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container-custom news-letter-section">
+        <div class="news-letter-wrapper">
+            <div class="new-letter-banner-image">
+                <img th:src="@{/images/newletter.png}" alt="Bánh nghệ thuật">
+            </div>
+
+            <div class="new-letter-banner-content">
+                <h2 class="new-letter-title">Đăng ký nhận tin</h2>
+                <p class="new-letter-description">
+                    Đăng ký ngay và được giảm giá <strong>15%</strong> cho lần mua hàng đầu tiên và nhiều chương trình hấp dẫn dành cho bạn!
+                </p>
+
+                <div class="subscribe-form">
+                    <input type="email" placeholder="Nhập email nhận tin khuyến mãi">
+                    <button type="button">ĐĂNG KÝ</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container-custom video-section">
+        <video th:src="@{/video/bakery_view.mp4}" controls autoplay muted loop></video>
+    </section>
+
+</main>
+
+<div th:replace="fragments/footer :: siteFooter"></div>
+</body>
+</html>

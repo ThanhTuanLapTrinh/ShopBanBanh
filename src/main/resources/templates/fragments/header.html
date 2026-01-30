@@ -1,0 +1,77 @@
+<div th:fragment="siteHeader">
+    <header class="header-container" id="header">
+        <div class="header-content">
+            <div class="header-logo">
+                <img th:src="@{/images/logotiembanh.png}" alt="Dola Bakery">
+            </div>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li><a th:href="@{/}" class="active-home">Trang chủ</a></li>
+                    <li><a th:href="@{/about}">Giới thiệu</a></li>
+                    <li class="product-dropdown">
+                        <a th:href="@{/products}">Sản phẩm <i class="fa-solid fa-chevron-down"></i></a>
+                        <div class="mega-menu">
+                            <div class="mega-column">
+                                <a href="#" class="mega-title">Bánh kem</a>
+                                <a href="#">Bánh sinh nhật</a>
+                                <a href="#">Bánh sự kiện</a>
+                                <a href="#">Bánh cho trẻ em</a>
+                                <a href="#">Bánh kem đặt trước</a>
+                            </div>
+
+                            <div class="mega-column">
+                                <a class="mega-title" href="#">Bánh mì</a>
+                                <a href="#">Bánh mì kẹp</a>
+                                <a href="#">Bánh cán lớp</a>
+                                <a href="#">Bánh mì gối</a>
+                                <a href="#">Bánh mì baguette</a>
+                                <a href="#">Bánh mì mặn</a>
+                                <a href="#">Bánh mì ngọt</a>
+                            </div>
+
+                            <div class="mega-column">
+                                <a class="mega-title" href="#">Bánh ngọt</a>
+                                <a href="#">Bánh bông lan</a>
+                                <a href="#">Bánh Chiffon</a>
+                                <a href="#">Bánh cuộn</a>
+                                <a href="#">Bánh su kem</a>
+                            </div>
+
+                            <div class="mega-column">
+                                <a class="mega-title" href="#">Bánh tráng miệng</a>
+                                <a href="#">Bánh miếng</a>
+                                <a href="#">Bánh mousse</a>
+                                <a href="#">Tiramisu</a>
+                                <a href="#">Pudding</a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li><a th:href="@{/news}">Tin tức</a></li>
+                    <li><a th:href="@{/contact}">Liên hệ</a></li>
+                    <li><a href="#">Hệ thống cửa hàng</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-icons">
+                <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <div class="user-dropdown">
+                    <a href="#"><i class="fa-regular fa-user"></i></a>
+                    <ul class="dropdown-menu user-menu">
+                        <li><a th:href="@{/auth/login}">Đăng nhập</a></li>
+                        <li><a th:href="@{/auth/register}">Đăng ký</a></li>
+                    </ul>
+                </div>
+                <a href="#" class="header-icon-badge">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="favorite-badge">0</span>
+                </a>
+                <a href="#" class="header-icon-badge">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+</div>

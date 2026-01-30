@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng Ký - Tiệm Bánh Bơ Vơ</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="icon" th:href="@{/images/logobrowser.png}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Playball&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="page-wrapper">
+
+</div>
+<div th:replace="fragments/header :: siteHeader"></div>
+
+<div class="banner-custom-container" th:style="'background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('+ @{/images/banner.png} +');'">
+    <h2>ĐĂNG KÝ TÀI KHOẢN</h2>
+    <div class="banner-custom-content">
+        <a th:href="@{/}">Trang chủ</a>
+        >
+        <span>Đăng ký tài khoản</span>
+    </div>
+</div>
+
+<main class="page-form">
+    <section class="register-container">
+        <h2 class="register-title">ĐĂNG KÝ</h2>
+
+        <form th:action="@{/auth/register}" method="post" class="register-form">
+            <input class="register-input" type="text" name="lastName" placeholder="Họ" required>
+            <input class="register-input" type="text" name="firstName" placeholder="Tên" required>
+            <input class="register-input" type="email" name="email" placeholder="Email" required>
+            <input class="register-input" type="tel" name="phone" placeholder="Số điện thoại" required>
+            <input class="register-input" type="password" name="password" placeholder="Mật khẩu" required>
+
+            <button type="submit" class="btn-register">Đăng ký</button>
+        </form>
+
+        <p class="separator-text">Hoặc đăng nhập bằng</p>
+
+        <div class="social-group">
+            <button class="social-btn btn-facebook">
+                <span class="icon">f</span> Facebook
+            </button>
+            <button class="social-btn btn-google">
+                <span class="icon">G+</span> Google
+            </button>
+        </div>
+    </section>
+</main>
+
+<div th:replace="fragments/footer :: siteFooter"></div>
+</body>
+</html>
