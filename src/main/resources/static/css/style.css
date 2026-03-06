@@ -1533,3 +1533,195 @@ main{
     border: none;
     border-radius: 6px;
 }
+
+/* =========== PHÂN TRANG GIỎ HÀNG ===========*/
+.cart-empty{
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 150px;
+}
+/*.cart-empty i{*/
+/*    font-size: 50px;*/
+/*    color: #333333;*/
+/*}*/
+.cart-empty img{
+    width: 100px;
+    height: 100px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.cart-empty span{
+    color: #333333;
+    font-size: 14px;
+    margin: 30px 20px;
+    padding: 10px;
+}
+/* =========== PHẦN TRANG SẢN PHẨM YÊU THÍCH ==============*/
+
+/* =========== PHẦN TRANG CHI TIẾT SẢN PHẨM ===============*/
+/** {*/
+/*    box-sizing: border-box;*/
+/*    font-family: Arial, sans-serif;*/
+/*    margin: 0;*/
+/*    padding: 0;*/
+/*}*/
+
+/*body {*/
+/*    background-color: #f9f9f9;*/
+/*    padding: 20px;*/
+/*}*/
+
+/*.container {*/
+/*    max-width: 1000px;*/
+/*    margin: 0 auto;*/
+/*    background: #fff;*/
+/*    padding: 20px;*/
+/*}*/
+
+/*!* Bố cục cột *!*/
+/*.product-header {*/
+/*    display: flex;*/
+/*    gap: 30px;*/
+/*}*/
+
+/*.product-gallery {*/
+/*    flex: 1;*/
+/*}*/
+
+/*.main-img {*/
+/*    width: 100%;*/
+/*    border-radius: 8px;*/
+/*}*/
+
+/*.thumbnails {*/
+/*    margin-top: 10px;*/
+/*    display: flex;*/
+/*    gap: 10px;*/
+/*}*/
+
+/*.thumbnails img {*/
+/*    width: 80px;*/
+/*    border: 1px solid #ddd;*/
+/*    border-radius: 4px;*/
+/*}*/
+
+/*!* Thông tin sản phẩm *!*/
+/*.product-info {*/
+/*    flex: 1;*/
+/*}*/
+
+/*.product-title {*/
+/*    font-size: 24px;*/
+/*    color: #333;*/
+/*}*/
+
+/*.highlight {*/
+/*    color: #d4a017;*/
+/*}*/
+
+/*.price {*/
+/*    font-size: 28px;*/
+/*    color: #d4a017;*/
+/*    font-weight: bold;*/
+/*    margin: 15px 0;*/
+/*}*/
+
+/*.quantity-controls {*/
+/*    display: inline-flex;*/
+/*    border: 1px solid #ccc;*/
+/*    margin-left: 10px;*/
+/*}*/
+
+/*.quantity-controls button {*/
+/*    padding: 5px 15px;*/
+/*    background: #d4a017;*/
+/*    color: white;*/
+/*    border: none;*/
+/*    cursor: pointer;*/
+/*}*/
+
+/*.quantity-controls input {*/
+/*    width: 40px;*/
+/*    text-align: center;*/
+/*    border: none;*/
+/*    border-left: 1px solid #ccc;*/
+/*    border-right: 1px solid #ccc;*/
+/*}*/
+
+/*!* Nút bấm *!*/
+/*.action-buttons {*/
+/*    display: flex;*/
+/*    gap: 10px;*/
+/*    margin-top: 20px;*/
+/*}*/
+
+/*.btn-add-cart, .btn-wishlist {*/
+/*    flex: 1;*/
+/*    background-color: #d4a017;*/
+/*    color: white;*/
+/*    border: none;*/
+/*    padding: 10px;*/
+/*    border-radius: 4px;*/
+/*    cursor: pointer;*/
+/*    font-weight: bold;*/
+/*}*/
+
+/*.btn-wishlist {*/
+/*    background-color: #d4a017;*/
+/*}*/
+
+/*!* Voucher box *!*/
+/*.voucher-box {*/
+/*    margin-top: 20px;*/
+/*    border: 1px solid #eee;*/
+/*    border-radius: 10px;*/
+/*    padding: 15px;*/
+/*}*/
+
+/*.voucher-header {*/
+/*    background: #d4a017;*/
+/*    color: white;*/
+/*    padding: 5px 15px;*/
+/*    border-radius: 20px;*/
+/*    display: inline-block;*/
+/*    margin-bottom: 10px;*/
+/*}*/
+
+/*.copy-btn {*/
+/*    background: #e9d5a1;*/
+/*    padding: 2px 8px;*/
+/*    border-radius: 4px;*/
+/*    font-size: 12px;*/
+/*    cursor: pointer;*/
+/*    float: right;*/
+/*}*/
+
+/*!* Tab mô tả *!*/
+/*.product-description {*/
+/*    margin-top: 50px;*/
+/*}*/
+
+/*.tabs {*/
+/*    border-bottom: 2px solid #eee;*/
+/*    margin-bottom: 20px;*/
+/*}*/
+
+/*.tab {*/
+/*    display: inline-block;*/
+/*    padding: 10px 20px;*/
+/*    font-weight: bold;*/
+/*    color: #666;*/
+/*}*/
+
+/*.tab.active {*/
+/*    color: #d4a017;*/
+/*    border-bottom: 2px solid #d4a017;*/
+/*}*/
+
+/*.desc-content p {*/
+/*    margin-bottom: 10px;*/
+/*    line-height: 1.6;*/
+/*    color: #444;*/
+/*}*/
